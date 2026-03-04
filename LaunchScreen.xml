@@ -1,0 +1,32 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ContentPage xmlns="http://schemas.microsoft.com/dotnet/2021/maui"
+             xmlns:x="http://schemas.microsoft.com/winfx/2009/xaml"
+             xmlns:ff="clr-namespace:FFImageLoading.Maui;assembly=FFImageLoading.Maui"
+             x:Class="Animation_in_Emu.LaunchScreen"
+             Title="LaunchScreen"
+             BackgroundColor="White">
+
+    <Grid>
+        <!-- App Logo -->
+        <ff:CachedImage Source="craftfly.gif"
+                        HeightRequest="128"
+                        WidthRequest="128"
+                        CacheDuration="30"
+                        HorizontalOptions="Center"
+                        VerticalOptions="Center">
+            <ff:CachedImage.Transformations>
+            </ff:CachedImage.Transformations>
+        </ff:CachedImage>
+
+
+        <!-- App Name (Optional) -->
+        <Label Text="MY APP"
+               TextColor="#333333"
+               FontSize="24"
+               FontAttributes="Bold"
+               HorizontalOptions="Center"
+               VerticalOptions="End"
+               Margin="0,0,0,100"/>
+    </Grid>
+
+</ContentPage>
